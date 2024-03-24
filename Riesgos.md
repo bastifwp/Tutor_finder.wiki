@@ -1,2 +1,2 @@
 
-![riesgos](https://github.com/bastifwp/Proyecto_Apprende/assets/64438058/210f7ffd-9de4-4436-ac6a-33c7ed9d8c94)
+![riesgo](https://github.com/bastifwp/Proyecto_Apprende/assets/64438058/b20d82d3-074b-4936-9021-25ac97c91deb)
