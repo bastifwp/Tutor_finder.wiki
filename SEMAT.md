@@ -36,17 +36,13 @@
 
 # Software System
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/e57e5b77-fdc7-418d-81ab-f1567328e5a0" width="120" height="170">
-
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/73db7987-d450-4adb-9765-d0e69b26b47a" width="120" height="170">
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170">
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/8944f67d-647c-4966-86d5-23812d15c356" width="120" height="170">
-
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/ef5a76f9-0599-403f-bee9-22d10ad064fa" width="120" height="170">
-
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/866a5db6-b4ab-4cb5-9098-79972300048e" width="120" height="170">
-
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/eaac896e-282f-4af1-b9d6-5a9c4ec2a767" width="120" height="170">
 
 
@@ -59,6 +55,20 @@
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170">
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/a4866351-9d54-41e1-8bb3-e6c593cb0347" width="120" height="170">
+
+
+# Way of Working
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/60eac8a8-fbdb-420a-957f-e7a2848a9c79" width="120" height="170">
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/203d31f4-2e07-4180-b4f8-d133c3d58f32" width="120" height="170">
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/06a9ef54-0bf4-4efb-b1bd-03731bfcac5b" width="120" height="170">
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/ebac16c9-b2f6-48a5-ad8c-c37e111784e7" width="120" height="170">
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/ca956fab-fc78-4f6c-bf41-ef54d19064f1" width="120" height="170">
+
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170">
+
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/f8f43e88-bd51-4a15-bd69-2aff7f9b6c11" width="120" height="170">
+
+
 
 
 
