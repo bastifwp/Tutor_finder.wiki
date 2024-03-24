@@ -3,5 +3,5 @@
 * [Integrantes](Integrantes)
 * [Diagrama de Contexto](Diagrama-de-Contexto)
 * [Modelo de Dominio](Modelo-de-Dominio)
-* [riesgos](Riesgos)
+* [Riesgos](Riesgos)
 * [SEMAT](SEMAT)
