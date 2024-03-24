@@ -6,7 +6,7 @@
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/f56f1aaa-c031-40dc-ae74-f6c5386db7bd" width="120" height="170"> 
 
-<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/01da4dee-a866-4d65-b885-63d27febb049" width="120" height="170"> 
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/74ba46d5-f23f-4d68-8969-cfde775ed537" width="120" height="170"> 
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/4391b294-94e6-489a-bac9-593331754742" width="120" height="170"> 
 
