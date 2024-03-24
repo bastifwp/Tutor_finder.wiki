@@ -62,8 +62,15 @@
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/eaac896e-282f-4af1-b9d6-5a9c4ec2a767" width="120" height="170">
 
 
+# Team
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/9dc4fc52-c6fa-40ea-a060-2bd1c1aca100" width="120" height="170">
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/8f07bcbc-1ddc-4c45-8233-76405f9cfd4f" width="120" height="170">
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/df6244e3-65f5-4d6c-a1ab-79ffe6d0d08d" width="120" height="170">
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5b3c577a-ebaa-48d6-8266-fc8e1a8e53a9" width="120" height="170">
 
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170">
 
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/a4866351-9d54-41e1-8bb3-e6c593cb0347" width="120" height="170">
 
 
 
