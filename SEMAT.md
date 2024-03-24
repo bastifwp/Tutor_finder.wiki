@@ -30,3 +30,30 @@
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5283219a-cada-4895-971a-2af2a51d8e0e" width="120" height="170"> 
 
 
+# Requierments
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/b1ae5899-a061-4280-a53f-999712595957" width="120" height="170"> 
+
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/08525985-a24d-46f2-8bb5-b18fdf6ffabd" width="120" height="170">
+
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/565a831e-21a2-4ecd-9ab9-34365c302b5b" width="120" height="170">
+
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/9baf1b48-672f-44c5-a5e3-ae3b2db57f2f" width="120" height="170">
+
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170"> 
+
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/c8bed809-2383-48cd-9ad8-cbbb28b291bd" width="120" height="170">
+
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/520923a7-46c0-41f8-ad6c-43f1152fe05e" width="120" height="170">
+
+
+
+
+
+
+
+
+
+
+
+
+
