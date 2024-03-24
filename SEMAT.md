@@ -8,4 +8,10 @@
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/4391b294-94e6-489a-bac9-593331754742" width="120" height="170"> 
 
-<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/3a3e90d8-4c83-4bc3-a9f2-5297b57109fd" width="120" height="170" style="margin-left: 200px;"> 
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/3a3e90d8-4c83-4bc3-a9f2-5297b57109fd" width="120" height="170" 
+
+<style>
+margin-left: 10px;
+</style
+
+> 
