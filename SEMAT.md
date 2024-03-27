@@ -9,6 +9,10 @@
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/4391b294-94e6-489a-bac9-593331754742" width="120" height="170"> 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/3a3e90d8-4c83-4bc3-a9f2-5297b57109fd" width="120" height="170" > 
 
+El alpha "StakeHolders", se encuentra en el estado "In Agreement", de acuerdo con las reuniones con el cliente y stakeholders, hemos identificado el objetivo del proyecto (primarios y secundarios) además de los criterios de éxito correspondeintes para la entrega en el ramo INF236.
+
+Actualmente, se espera una reunión para identificar las prioridades y perspectivas del cliente en base a nuestro proyecto actual.
+
 
 # Opportunity
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/373fccf2-01c7-4909-ada0-e202b4e45654" width="120" height="170" > 
