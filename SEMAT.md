@@ -81,7 +81,7 @@ Sin embargo, otras funcionalidades escenciales identificadas el semestre anterio
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/f8f43e88-bd51-4a15-bd69-2aff7f9b6c11" width="120" height="170">
 
-
+El alpha "Way of Working" se encuentra en el estado "Working Wel", de acuerdo con el trabajo realizado el semestre anterior se observó un progreso predecible, cumpliendo con las entregas iterativo-incrementales, aplicando correctametne las prácticas y frameworks para facilitar la creción del sistema. El equipo cuenta con una comunicación contínua utilizando distintas plataformas (Whatsapp, correo y discord).
 
 # Work
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/ca32d537-e57a-4448-ae8c-6582b4b7a37b" width="120" height="170">
