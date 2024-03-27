@@ -41,6 +41,8 @@ Actualmente se debe verificar cuales son las prioridades de los stakeholders a p
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/c8bed809-2383-48cd-9ad8-cbbb28b291bd" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/520923a7-46c0-41f8-ad6c-43f1152fe05e" width="120" height="170">
 
+El alpha "Requirements" se encuentra en el estado "Acceptable", pues se han llegado a acuerdo entre stakeholders y el equipo, definiendo bien el proyecto, sus participantes y sus fondos. Además se han establecido las funciones que el sistema debe poseer, una idea del sistema que se pretende crear y como se podría medir su éxito basándonos en las características que debe poseer y que tan bien implementadas están.
+
 
 # Software System
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/e57e5b77-fdc7-418d-81ab-f1567328e5a0" width="120" height="170">
