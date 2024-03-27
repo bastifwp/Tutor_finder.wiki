@@ -69,9 +69,11 @@ Sin embargo, otras funcionalidades escenciales identificadas el semestre anterio
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5b3c577a-ebaa-48d6-8266-fc8e1a8e53a9" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/a4866351-9d54-41e1-8bb3-e6c593cb0347" width="120" height="170">
 
-El alpha "Team", se encuentra en el estado "Performing". Tras formar grupo para el proyecto de INF236, el equipo tiene claro cómo manejar la comunicación, la distribución de tareas y todo lo necesario para agilizar el trabajo en conjunto, lo cual está siendo implementado para optimizar el desarrollo del proyecto.
+El alpha "Team", se encuentra en el estado "Collaborating". Tras formar grupo para el proyecto de INF236, el equipo tiene claro cómo manejar la comunicación, la distribución de tareas y todo lo necesario para agilizar el trabajo en conjunto.
 
-Actualmente se incorporó un integrante nuevo, el cual se integró de inmediato a las necesidades del equipo y muestra un compromiso sólido con el proyecto.
+Recientemente se incorporó un integrante nuevo, el cual se integró de inmediato a las necesidades del equipo y muestra un compromiso sólido con el proyecto.
+
+Actualmente nos enfrentamos al desafío de llevar a cabo una revisión y corrección del trabajo previamente realizado para optimizar lo que lo así lo requiera.
 
 # Way of Working
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/60eac8a8-fbdb-420a-957f-e7a2848a9c79" width="120" height="170">
