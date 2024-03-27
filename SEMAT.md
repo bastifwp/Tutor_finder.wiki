@@ -55,9 +55,9 @@ El alpha "Requirements" se encuentra en el estado "Acceptable", pues se han lleg
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/866a5db6-b4ab-4cb5-9098-79972300048e" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/eaac896e-282f-4af1-b9d6-5a9c4ec2a767" width="120" height="170">
 
-El alpha "Software System" se encuentra en el estado "Demonstrable", previamente se crearon modelos de dominio y diagramas de contexto que demuestran la arquitectura y el comportamiento esperado del sistema, este cuenta con una funcionalidad básica (búsqueda de tallerista en base a un prompt), podemos evaluar el funcionamiento a través de nuestros criterios de éxito e historias de usuario.
+El alpha "Software System" se encuentra en el estado "Architecture Selected", previamente se crearon modelos de dominio y diagramas de contexto que demuestran la arquitectura y el comportamiento esperado del sistema, se seleccionaron las tecnologías de trabajo y se ha implementado una funiconalidad básica (búsqueda de tallerista en base a un promt). Podemos evaluar el funcionamiento a través de nuestros criterios de éxito e historias de usuario.
 
-Sin embargo, otras funcionalidades escenciales identificadas el semestre anterior (búsqueda de insumos y acceso a historial de búsqueda) aún no se encuentran implementadas. Actualmente, a través de una reunión con el cliente, se espera reconsiderar las funcionalidades esenciales y prioritarias para este semestre.
+Otras funcionalidades escenciales identificadas el semestre anterior (búsqueda de insumos y acceso a historial de búsqueda) aún no se encuentran implementadas. Actualmente, a través de una reunión con el cliente, se espera reconsiderar las funcionalidades escenciales y prioritarias para este semestre.
 
 # Team
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/9dc4fc52-c6fa-40ea-a060-2bd1c1aca100" width="120" height="170">
