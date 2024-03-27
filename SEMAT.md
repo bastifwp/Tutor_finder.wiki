@@ -101,5 +101,5 @@ El alpha "Way of Working" se encuentra en el estado "Working Wel", de acuerdo co
 
 El alpha "Work" se encuentra en el estado "Started", pues están definidos los stakeholders, las prioridades del proyecto, sus restricciones, su presupuesto, y además ya se ha desarrollado un plan para la creación del sistema tomando en cuenta estas cosas. Actualmente el sistema se encuentra en desarrollo, y contamos con un progreso considerable, con funciones ya testeadas y evaluadas.
 
-
+#2 Alphas proritarios
 
