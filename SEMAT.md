@@ -94,7 +94,7 @@ El alpha "Way of Working" se encuentra en el estado "Working Wel", de acuerdo co
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/de4febf2-25c0-41d3-94d2-5b7fa579ae49" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/f1b216d3-b388-4c61-a629-4cef035267c2" width="120" height="170">
 
-El alpha "Work" se encuentra en el estado "Under Control", pues están definidos los stakeholders, las prioridades del proyecto, sus restricciones, su presupuesto, y además ya se ha desarrollado un plan para la creación del sistema tomando en cuenta estas cosas. Actualmente el sistema se encuentra en desarrollo, y contamos con un progreso considerable, con funciones ya testeadas y evaluadas, además de un plan para continuar continuar con el desarrollo del sistema bajo control.
+El alpha "Work" se encuentra en el estado "Under Control", pues están definidos los stakeholders, las prioridades del proyecto, sus restricciones, su presupuesto, y además ya se ha desarrollado un plan para la creación del sistema tomando en cuenta estas cosas. Actualmente el sistema se encuentra en desarrollo, y contamos con un progreso considerable, con funciones ya testeadas y evaluadas, además de un plan para continuar con el desarrollo del sistema bajo control.
 
 
 
