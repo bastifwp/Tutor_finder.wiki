@@ -9,9 +9,9 @@
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/4391b294-94e6-489a-bac9-593331754742" width="120" height="170"> 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/3a3e90d8-4c83-4bc3-a9f2-5297b57109fd" width="120" height="170" > 
 
-El alpha "StakeHolders", se encuentra en el estado "In Agreement". De acuerdo con las reuniones con el cliente y stakeholders, hemos identificado el objetivo del proyecto (primarios y secundarios) además de los criterios de éxito correspondientes para la entrega en el ramo INF236.
+El aplha "StakeHolders" se encuentra en el estado "Involved". Se han realizado entregas y reuniones con el cliente, en donde se ha recibido feedback del sistema creado el semestre anterior y se han comunicado los cambios en los requerimientos.
 
-Actualmente, se espera una reunión para identificar las prioridades y perspectivas del cliente en base a nuestro proyecto actual.
+Actualmente, se espera una reunioón para identificar las prioridades del cliente en base a nuestro proyecto actual.
 
 
 # Opportunity
