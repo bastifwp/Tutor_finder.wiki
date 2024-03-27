@@ -25,7 +25,7 @@ Actualmente, se espera una reunioón para identificar las prioridades del client
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/597a4ef8-4afc-43c7-b2af-703df046b986" width="120" height="170" >
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5283219a-cada-4895-971a-2af2a51d8e0e" width="120" height="170"> 
 
-El alpha "Opportunity" se encuentra en el estado "Addressed". En las reuniones se ha identificado el problema y cómo podríamos ayudar al cliente, se ha generado una idea de solución y el semestre pasado se comenzó a implementar.
+El alpha "Opportunity" se encuentra en el estado "Viable". En las reuniones se ha identificado el problema y cómo podríamos ayudar al cliente, se ha generado una idea de solución y el semestre pasado se comenzó a implementar cumpliendo con las restricciones identificadas.
 
 Actualmente se debe verificar cuales son las prioridades de los stakeholders a partir del estado actual del proyecto y así analizar si se encuentra satisfecho con la solución propuesta.
 
