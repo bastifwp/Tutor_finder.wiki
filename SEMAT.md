@@ -11,7 +11,7 @@
 
 El aplha "StakeHolders" se encuentra en el estado "Involved". Se han realizado entregas y reuniones con el cliente, en donde se ha recibido feedback del sistema creado el semestre anterior y se han comunicado los cambios en los requerimientos.
 
-Actualmente, se espera una reunioón para identificar las prioridades del cliente en base a nuestro proyecto actual.
+Actualmente, se espera una reunión para identificar las prioridades del cliente en base a nuestro proyecto actual.
 
 
 # Opportunity
@@ -41,7 +41,7 @@ Actualmente se debe verificar cuales son las prioridades de los stakeholders a p
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/c8bed809-2383-48cd-9ad8-cbbb28b291bd" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/520923a7-46c0-41f8-ad6c-43f1152fe05e" width="120" height="170">
 
-El alpha "Requirements" se encuentra en el estado "Acceptable", pues se han llegado a acuerdo entre stakeholders y el equipo, definiendo bien el proyecto, sus participantes y sus fondos. Además se han establecido las funciones que el sistema debe poseer, una idea del sistema que se pretende crear y como se podría medir su éxito basándonos en las características que debe poseer y que tan bien implementadas están.
+El alpha "Requirements" se encuentra en el estado "Acceptable", pues se han llegado a acuerdo entre stakeholders y el equipo, definiendo bien el proyecto, sus participantes y sus fondos. Además se han establecido las funciones que el sistema debe poseer, una idea del sistema que se pretende crear y cómo se podría medir su éxito basándonos en las características que debe poseer y qué tan bien implementadas están.
 
 
 # Software System
@@ -55,9 +55,9 @@ El alpha "Requirements" se encuentra en el estado "Acceptable", pues se han lleg
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/866a5db6-b4ab-4cb5-9098-79972300048e" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/eaac896e-282f-4af1-b9d6-5a9c4ec2a767" width="120" height="170">
 
-El alpha "Software System" se encuentra en el estado "Demonstrable", previamente se crearon modelos de dominio y diagramas de contexto que demuestran la arquitectura y el comportamiento esperado del sistema, este cuenta con una funcionalidad básica (búsqueda de tallerista en base a un promt), podemos evaluar el funcionamiento a través de nuestros criterios de éxito e historias de usuario.
+El alpha "Software System" se encuentra en el estado "Demonstrable", previamente se crearon modelos de dominio y diagramas de contexto que demuestran la arquitectura y el comportamiento esperado del sistema, este cuenta con una funcionalidad básica (búsqueda de tallerista en base a un prompt), podemos evaluar el funcionamiento a través de nuestros criterios de éxito e historias de usuario.
 
-Sin embargo, otras funcionalidades escenciales identificadas el semestre anterior (búsqueda de insumos y acceso a historial de búsqueda) aún no se encuentran implementadas. Actualmente, a través de una reunión con el cliente, se espera reconsiderar las funcionalidades escenciales y prioritarias para este semestre.
+Sin embargo, otras funcionalidades escenciales identificadas el semestre anterior (búsqueda de insumos y acceso a historial de búsqueda) aún no se encuentran implementadas. Actualmente, a través de una reunión con el cliente, se espera reconsiderar las funcionalidades esenciales y prioritarias para este semestre.
 
 # Team
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/9dc4fc52-c6fa-40ea-a060-2bd1c1aca100" width="120" height="170">
@@ -69,9 +69,7 @@ Sin embargo, otras funcionalidades escenciales identificadas el semestre anterio
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5b3c577a-ebaa-48d6-8266-fc8e1a8e53a9" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/a4866351-9d54-41e1-8bb3-e6c593cb0347" width="120" height="170">
 
-El alpha "Team", se encuentra en el estado "Collaborating". Tras formar grupo para el proyecto de INF236, el equipo tiene claro cómo manejar la comunicación, la distribución de tareas y todo lo necesario para agilizar el trabajo en conjunto.
-
-Recientemente se incorporó un integrante nuevo, el cual se integró de inmediato a las necesidades del equipo y muestra un compromiso sólido con el proyecto.
+El alpha "Team", se encuentra en el estado "Collaborating". Tras formar grupo para el proyecto de INF236, el equipo tiene claro cómo manejar la comunicación, la distribución de tareas y todo lo necesario para agilizar el trabajo en conjunto.Recientemente se incorporó un integrante nuevo, el cual se integró de inmediato a las necesidades del equipo y muestra un compromiso sólido con el proyecto.
 
 Actualmente nos enfrentamos al desafío de llevar a cabo una revisión y corrección del trabajo previamente realizado para optimizar lo que lo así lo requiera.
 
@@ -86,7 +84,7 @@ Actualmente nos enfrentamos al desafío de llevar a cabo una revisión y correcc
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/f8f43e88-bd51-4a15-bd69-2aff7f9b6c11" width="120" height="170">
 
-El alpha "Way of Working" se encuentra en el estado "Working Wel", de acuerdo con el trabajo realizado el semestre anterior se observó un progreso predecible, cumpliendo con las entregas iterativo-incrementales, aplicando correctametne las prácticas y frameworks para facilitar la creción del sistema. El equipo cuenta con una comunicación contínua utilizando distintas plataformas (Whatsapp, correo y discord).
+El alpha "Way of Working" se encuentra en el estado "Working Well", de acuerdo con el trabajo realizado el semestre anterior se observó un progreso predecible, cumpliendo con las entregas iterativo-incrementales, aplicando correctamente las prácticas y frameworks para facilitar la creación del sistema. El equipo cuenta con una comunicación continua utilizando distintas plataformas (Whatsapp, correo y discord).
 
 # Work
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/ca32d537-e57a-4448-ae8c-6582b4b7a37b" width="120" height="170">
