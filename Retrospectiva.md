@@ -1,4 +1,4 @@
-Autoevaluación del estado del proyecto
+## Autoevaluación del estado del proyecto
 * [SEMAT](SEMAT)
 
 < Discuta brevemente los dos Alphas que su equipo considere más prioritarios y qué
@@ -8,5 +8,5 @@ Considerando la evaluación del proyecto a traves de los alphas, los dos priorit
 1. a
 2. a
 
-Riesgos identificados
+## Riesgos identificados
 * [Riesgos](Riesgos)
