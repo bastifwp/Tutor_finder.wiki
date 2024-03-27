@@ -90,7 +90,7 @@ El alpha "Way of Working" se encuentra en el estado "Working Wel", de acuerdo co
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/ca32d537-e57a-4448-ae8c-6582b4b7a37b" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5e9853fc-0453-4adc-8bb1-abaf7cf1a452" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/73d30705-b12b-4c5d-8e83-a14e6ef4087a" width="120" height="170">
-<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/d4824e51-c27d-4881-bc2f-8ab0afb6f01f" width="120" height="170">
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/44cc251a-5357-49c4-9085-9ce9b174682c" width="120" height="170">
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170">
 
