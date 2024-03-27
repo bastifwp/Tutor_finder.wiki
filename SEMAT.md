@@ -25,7 +25,7 @@ Actualmente, se espera una reunión para identificar las prioridades y perspecti
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5283219a-cada-4895-971a-2af2a51d8e0e" width="120" height="170"> 
 
-El aplha "Opportunity" se encuentra en el estado "Addressed". En las reuniones se ha identificado el problema y cómo podríamos ayudar al cliente, se ha generado una idea de solución y el semestre pasado se comenzó a implementar.
+El alpha "Opportunity" se encuentra en el estado "Addressed". En las reuniones se ha identificado el problema y cómo podríamos ayudar al cliente, se ha generado una idea de solución y el semestre pasado se comenzó a implementar.
 
 Actualmente se debe verificar cuales son las prioridades de los stakeholders a partir del estado actual del proyecto y así analizar si se encuentra satisfecho con la solución propuesta.
 
