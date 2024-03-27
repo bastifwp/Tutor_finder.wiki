@@ -2,10 +2,10 @@
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/b59782b4-3ed2-47ec-82c5-540588e6938e" width="120" height="170"> 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/6349247b-7417-4fd7-8d30-ccea94040d93" width="120" height="170"> 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5b77b60b-a1a7-4fbd-a8a1-cd5bd9b08169" width="120" height="170"> 
-<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/f56f1aaa-c031-40dc-ae74-f6c5386db7bd" width="120" height="170"> 
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170"> 
 
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/f56f1aaa-c031-40dc-ae74-f6c5386db7bd" width="120" height="170"> 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/4391b294-94e6-489a-bac9-593331754742" width="120" height="170"> 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/3a3e90d8-4c83-4bc3-a9f2-5297b57109fd" width="120" height="170" > 
 
@@ -19,10 +19,10 @@ Actualmente, se espera una reunión para identificar las prioridades y perspecti
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/e09ef002-cabb-4949-b14d-42e96c409e4e" width="120" height="170" > 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/c2bc6a77-1341-4dca-8c99-1d92c8a148cc" width="120" height="170" > 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/6395e847-8f6a-42e9-9905-9d8e0b61179c" width="120" height="170" > 
-<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/597a4ef8-4afc-43c7-b2af-703df046b986" width="120" height="170" >
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170"> 
 
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/597a4ef8-4afc-43c7-b2af-703df046b986" width="120" height="170" >
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5283219a-cada-4895-971a-2af2a51d8e0e" width="120" height="170"> 
 
 El alpha "Opportunity" se encuentra en el estado "Addressed". En las reuniones se ha identificado el problema y cómo podríamos ayudar al cliente, se ha generado una idea de solución y el semestre pasado se comenzó a implementar.
@@ -46,10 +46,10 @@ El alpha "Requirements" se encuentra en el estado "Acceptable", pues se han lleg
 
 # Software System
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/e57e5b77-fdc7-418d-81ab-f1567328e5a0" width="120" height="170">
-<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/73db7987-d450-4adb-9765-d0e69b26b47a" width="120" height="170">
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170">
 
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/73db7987-d450-4adb-9765-d0e69b26b47a" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/8944f67d-647c-4966-86d5-23812d15c356" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/ef5a76f9-0599-403f-bee9-22d10ad064fa" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/866a5db6-b4ab-4cb5-9098-79972300048e" width="120" height="170">
@@ -63,10 +63,10 @@ Sin embargo, otras funcionalidades escenciales identificadas el semestre anterio
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/9dc4fc52-c6fa-40ea-a060-2bd1c1aca100" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/8f07bcbc-1ddc-4c45-8233-76405f9cfd4f" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/df6244e3-65f5-4d6c-a1ab-79ffe6d0d08d" width="120" height="170">
-<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5b3c577a-ebaa-48d6-8266-fc8e1a8e53a9" width="120" height="170">
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170">
 
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5b3c577a-ebaa-48d6-8266-fc8e1a8e53a9" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/a4866351-9d54-41e1-8bb3-e6c593cb0347" width="120" height="170">
 
 El alpha "Team", se encuentra en el estado "Performing". Tras formar grupo para el proyecto de INF236, el equipo tiene claro cómo manejar la comunicación, la distribución de tareas y todo lo necesario para agilizar el trabajo en conjunto, lo cual está siendo implementado para optimizar el desarrollo del proyecto.
@@ -90,10 +90,10 @@ El alpha "Way of Working" se encuentra en el estado "Working Wel", de acuerdo co
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/ca32d537-e57a-4448-ae8c-6582b4b7a37b" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/5e9853fc-0453-4adc-8bb1-abaf7cf1a452" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/73d30705-b12b-4c5d-8e83-a14e6ef4087a" width="120" height="170">
-<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/44cc251a-5357-49c4-9085-9ce9b174682c" width="120" height="170">
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/02279ca8-0e6a-41d9-9318-7326a50d574a" width="120" height="170">
 
+<img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/44cc251a-5357-49c4-9085-9ce9b174682c" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/de4febf2-25c0-41d3-94d2-5b7fa579ae49" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/f1b216d3-b388-4c61-a629-4cef035267c2" width="120" height="170">
 
