@@ -5,7 +5,7 @@
 medidas concretas y operacionales implementaría para alcanzar el siguiente estado. >
 
 Considerando la evaluación del proyecto a traves de los alphas, los dos prioritarios que identificamos son:
-1. a
+1. [Software System](https://github.com/bastifwp/Proyecto_Apprende/wiki/SEMAT#software-system)
 2. a
 
 ## Riesgos identificados
