@@ -110,3 +110,7 @@ Corresponde al alpha cuyo progreso es menor a todos los demás. Debido a contrat
 Debido a lo anterior, se debe establecer nuevamente con los stakeholders si estas funcionalidades siguen siendo deseadas y enfocar el trabajo en las características prioritarias, alcanzando así el progreso de los demás alphas.
 
 - Stakeholders
+
+Durante el desarrollo del proyecto el semestre pasado, tuvimos que priorizar solo ciertas funciones de la aplicación por falta de tiempo principalmente. Esto nos deja en una situación incierta al comenzar este nuevo semestre, pues no está claro si se espera que continuemos trabajando en los requerimientos que no se abordaron el semestre pasado, o bien, si solo hay que pulir las funcionalidades que actualmente ya posee nuestro sistema.
+
+Es por esto que será necesario aclarar nuevamente estos requerimientos con los stakeholders, ya sea en una reunión, o comunicandonos por otro medio. Sin saber esto, los pasos a seguir no son del todo claros, por lo que es prioritario resolver esta situación.
