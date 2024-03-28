@@ -104,6 +104,7 @@ El alpha "Work" se encuentra en el estado "Started", pues están definidos los s
 Hemos escogido dos de los alphas anteriores como prioritarios en base al nivel de progreso que posee cada uno y que tan importante es este para la continuación del desarrollo del proyecto. 
 
 - Software System
+
 Corresponde al alpha cuyo progreso es menor a todos los demás. Debido a contratiempos del semestre pasado, el desarrollo de la aplicación fue reducido a solo una de las funciones esperadas, lo cual nos deja con un sistema al cual le faltan varias características de las deseadas en un principio, como lo son la búsqueda de insumos y el acceso a un historial.
 
 Para revertir esta situación, tendremos que, primero, establecer con los stakeholders si estas funcionalidades siguen siendo deseadas, y de ser así concentrarnos solo en continuar con el desarrollo del sistema por un tiempo, para alcanzar el progreso de los demás alphas.
