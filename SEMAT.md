@@ -111,6 +111,6 @@ Debido a lo anterior, se debe establecer nuevamente con los stakeholders si esta
 
 - Stakeholders
 
-Durante el desarrollo del proyecto el semestre pasado, tuvimos que priorizar solo ciertas funciones de la aplicación por falta de tiempo principalmente. Esto nos deja en una situación incierta al comenzar este nuevo semestre, pues no está claro si se espera que continuemos trabajando en los requerimientos que no se abordaron el semestre pasado, o bien, si solo hay que pulir las funcionalidades que actualmente ya posee nuestro sistema.
+Durante el desarrollo del proyecto el semestre pasado, se priorizó el desarrollo de ciertas funcionalidades y características deseadas (búsqueda de talleristas e interfaz amigable). Esto nos deja en una situación incierta al comenzar este nuevo semestre, pues no está claro si se espera que continuemos trabajando en los requerimientos que no se abordaron el semestre pasado, si se debe mejorar el sistema actual o si se implementarán nuevas exigencias.
 
 Es por esto que será necesario aclarar nuevamente estos requerimientos con los stakeholders, ya sea en una reunión, o comunicandonos por otro medio. Sin saber esto, los pasos a seguir no son del todo claros, por lo que es prioritario resolver esta situación.
