@@ -9,4 +9,4 @@ Considerando la evaluación del proyecto a traves de los alphas, los dos priorit
 2. a
 
 ## Riesgos identificados
-* [Riesgos](Riesgos)
+![riesgo](https://github.com/bastifwp/Proyecto_Apprende/assets/64438058/b20d82d3-074b-4936-9021-25ac97c91deb)
