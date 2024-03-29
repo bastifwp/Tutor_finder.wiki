@@ -1,4 +1,6 @@
 # Autoevaluación del estado del proyecto
+Se utilizará SEMAT para determinar el estado actual del proyecto, identificando y argumentando el estado de cada alpha
+
 ## Stakeholders
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/b59782b4-3ed2-47ec-82c5-540588e6938e" width="120" height="170"> 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/6349247b-7417-4fd7-8d30-ccea94040d93" width="120" height="170"> 
