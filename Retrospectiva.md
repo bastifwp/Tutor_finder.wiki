@@ -1,5 +1,5 @@
 # Autoevaluación del estado del proyecto
-Se utilizará SEMAT para determinar el estado actual del proyecto, identificando y argumentando el estado de cada alpha
+Se utilizará SEMAT para determinar el estado actual del proyecto, identificando y argumentando el estado de cada alpha.
 
 ## Stakeholders
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/b59782b4-3ed2-47ec-82c5-540588e6938e" width="120" height="170"> 
@@ -58,9 +58,9 @@ El alpha "Requirements" se encuentra en el estado "Acceptable", pues se han lleg
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/866a5db6-b4ab-4cb5-9098-79972300048e" width="120" height="170">
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/eaac896e-282f-4af1-b9d6-5a9c4ec2a767" width="120" height="170">
 
-El alpha "Software System" se encuentra en el estado "Architecture Selected", previamente se crearon modelos de dominio y diagramas de contexto que demuestran la arquitectura y el comportamiento esperado del sistema, se seleccionaron las tecnologías de trabajo y se ha implementado una funiconalidad básica (búsqueda de tallerista en base a un promt). Podemos evaluar el funcionamiento a través de nuestros criterios de éxito e historias de usuario.
+El alpha "Software System" se encuentra en el estado "Architecture Selected", previamente se crearon modelos de dominio y diagramas de contexto que demuestran la arquitectura y el comportamiento esperado del sistema, se seleccionaron las tecnologías de trabajo y se ha implementado una funiconalidad básica (búsqueda de tallerista en base a un prompt). Podemos evaluar el funcionamiento a través de nuestros criterios de éxito e historias de usuario.
 
-Otras funcionalidades escenciales identificadas el semestre anterior (búsqueda de insumos y acceso a historial de búsqueda) aún no se encuentran implementadas. Actualmente, a través de una reunión con el cliente, se espera reconsiderar las funcionalidades escenciales y prioritarias para este semestre.
+Otras funcionalidades esenciales identificadas el semestre anterior (búsqueda de insumos y acceso a historial de búsqueda) aún no se encuentran implementadas. Actualmente, a través de una reunión con el cliente, se espera reconsiderar las funcionalidades esenciales y prioritarias para este semestre.
 
 ## Team
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/9dc4fc52-c6fa-40ea-a060-2bd1c1aca100" width="120" height="170">
@@ -87,7 +87,7 @@ Actualmente nos enfrentamos al desafío de llevar a cabo una revisión y correcc
 
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/f8f43e88-bd51-4a15-bd69-2aff7f9b6c11" width="120" height="170">
 
-El alpha "Way of Working" se encuentra en el estado "Working Well", de acuerdo con el trabajo realizado el semestre anterior se observó un progreso predecible, cumpliendo con las entregas iterativo-incrementales, aplicando correctamente las prácticas y frameworks para facilitar la creación del sistema. El equipo cuenta con una comunicación continua utilizando distintas plataformas (Whatsapp, correo y discord).
+El alpha "Way of Working" se encuentra en el estado "Working Well", de acuerdo con el trabajo realizado el semestre anterior se observó un progreso predecible, cumpliendo con las entregas iterativo-incrementales, aplicando correctamente las prácticas y frameworks para facilitar la creación del sistema. El equipo cuenta con una comunicación continua utilizando distintas plataformas (WhatsApp, correo y discord).
 
 ## Work
 <img src="https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/ca32d537-e57a-4448-ae8c-6582b4b7a37b" width="120" height="170">
@@ -104,11 +104,11 @@ El alpha "Work" se encuentra en el estado "Started", pues están definidos los s
 
 # Alphas proritarios
 
-Hemos escogido dos de los alphas anteriores como prioritarios en base al nivel de progreso que posee cada uno y que tan importante es este para la continuación del desarrollo del proyecto. 
+Hemos escogido dos de los alphas anteriores como prioritarios en base al nivel de progreso que posee cada uno y qué tan importante es este para la continuación del desarrollo del proyecto. 
 
 - Software System
 
-Corresponde al alpha cuyo progreso es menor a todos los demás. Debido a contratiempos del semestre pasado, el desarrollo de la aplicación fue reducido a solo una de las funciones esperadas, lo cual nos deja con un sistema al cual le faltan varias características de las deseadas en un principio, como lo son la búsqueda de insumos y el acceso a un historial.
+Corresponde al alpha cuyo progreso es menor a todos los demás. Debido a contratiempos del semestre pasado, el desarrollo de la aplicación fue reducido a sólo una de las funciones esperadas, lo cual nos deja con un sistema al cual le faltan varias características de las deseadas en un principio, como lo son la búsqueda de insumos y el acceso a un historial.
 
 Debido a lo anterior, se debe establecer nuevamente con los stakeholders si estas funcionalidades siguen siendo deseadas y enfocar el trabajo en las características prioritarias, alcanzando así el progreso de los demás alphas.
 
@@ -116,7 +116,7 @@ Debido a lo anterior, se debe establecer nuevamente con los stakeholders si esta
 
 Durante el desarrollo del proyecto el semestre pasado, se priorizó el desarrollo de ciertas funcionalidades y características deseadas (búsqueda de talleristas e interfaz amigable). Esto nos deja en una situación incierta al comenzar este nuevo semestre, pues no está claro si se espera que continuemos trabajando en los requerimientos que no se abordaron el semestre pasado, si se debe mejorar el sistema actual o si se implementarán nuevas exigencias.
 
-Es por esto que será necesario aclarar nuevamente estos requerimientos con los stakeholders, ya sea en una reunión, o comunicandonos por otro medio. Sin saber esto, los pasos a seguir no son del todo claros, por lo que es prioritario resolver esta situación.
+Es por esto que será necesario aclarar nuevamente estos requerimientos con los stakeholders, ya sea en una reunión, o comunicándonos por otro medio. Sin saber esto, los pasos a seguir no son del todo claros, por lo que es prioritario resolver esta situación.
 
 # Riesgos identificados
 ![riesgo](https://github.com/bastifwp/Proyecto_Apprende/assets/64438058/b20d82d3-074b-4936-9021-25ac97c91deb)
