@@ -2,7 +2,7 @@
 
 - Crear un sistema con búsqueda semi-automatizada que permita encontrar y contactar a un tallerista
 
-#Objetivos Secundarios
+# Objetivos Secundarios
 
 - Guardar registro histórico de búsquedas y resultados
 - Permitir la validación de los datos encontrados sobre un tallerista
