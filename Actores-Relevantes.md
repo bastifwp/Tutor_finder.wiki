@@ -1,0 +1,2 @@
+- Equipo encargado de organizar los talleres de Apprende
+- Talleristas
