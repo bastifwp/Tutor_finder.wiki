@@ -1,1 +1,4 @@
-a
+- La información que levanta el sistema se relaciona correctamente con el taller buscado por el usuario
+- Se puede acceder e interactuar con el registro histórico de búsqueda
+- Se puede marcar cuales talleristas han sido efectivamente contactados
+- El sistema permite a los talleristas seleccionados subir su propuesta de taller para evaluación del equipo de Apprende
