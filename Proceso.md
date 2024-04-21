@@ -1,3 +1,3 @@
 Extensión del sistema
-***
+-
 a
