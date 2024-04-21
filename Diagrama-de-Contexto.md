@@ -1,1 +1,1 @@
-![Diagrama_de_contexto](https://github.com/bastifwp/Proyecto_Apprende/assets/64438058/e5a0a9b0-ad57-4bdc-8cf8-1cd65905a3ac)
+![Diagrama de contexto](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/3327ac07-f59e-4a6b-a0f2-6276e6ba2101)
