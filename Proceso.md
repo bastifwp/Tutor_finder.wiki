@@ -16,10 +16,10 @@ El semestre anterior el cliente buscaba el siguiente funcionamiento del sistema:
 
 Extensión del sistema
 -
-Actualmente, el cliente solicito una extensión de las funcionalidades del sistema centrado en la búsqueda de tallerisas,
+Actualmente, el cliente solicitó una extensión de las funcionalidades del sistema centrado en la búsqueda de talleristas:
 * Registro de gestión de los talleristas buscados
 * Tallerista puede subir una propuesta de clase por medio de un formulario
-* Ejecutivo de apprende puede evaluar propuesta de tallerista
+* Ejecutivo de Apprende puede evaluar propuesta de tallerista
 
 Por lo tanto las funcionalidades del sistema son las siguientes:
 
