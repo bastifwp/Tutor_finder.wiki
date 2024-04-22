@@ -21,6 +21,6 @@ Actualmente, el cliente solicito una extensión de las funcionalidades del siste
 * Tallerista puede subir una propuesta de clase por medio de un formulario
 * Ejecutivo de apprende puede evaluar propuesta de tallerista
 
-EL proceso descrito por el cliente se resume en la siguiente imágen:
+Por lo tanto las funcionalidades del sistema son las siguientes:
 
 ![funcionamiento_cliente](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/aedcf7f7-6bcc-4687-861b-e02db2bfc333)
