@@ -4,7 +4,7 @@ Se subió el repositorio de github a la plataforma soundcloud.io, al realizar pr
 
 ![image](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/99b0f47c-c371-4191-9991-e33a511c4790)
 
-La issue que se solucionó para pasar a la iteración 1 fue la siguiente
+La issue que se solucionó para pasar a la iteración 1 fue la siguiente (estaba repetida):
 
 ![image](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/572ee370-21dd-42f0-9abd-85be99d896d4)
 
