@@ -36,3 +36,12 @@ Se selecciona lo anterior pues la consistencia ayuda a comprender el código de 
 
 Como solución se cambió el parametro "cls" por "self".
 
+# Iteración 2
+La re-inspeción resultó en el siguiente resultado:
+![Proyecto_apprende_V2](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/fc5e2821-0d10-4d21-bf68-c8a49ca316b2)
+
+Podemos destacar que las issues seleccionadas fueron efectivamente resuletas:
+![fixed_issues](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/0c8f33fe-d671-4ebb-bfe7-88f7e8e8661b)
+
+
+
