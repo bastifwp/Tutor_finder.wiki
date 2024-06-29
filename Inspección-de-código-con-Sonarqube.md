@@ -16,9 +16,9 @@ La inspección de código indicó lo siguiente:
 ![Proyecto_apprende_V1](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/964ceb05-8ee3-44d0-8885-8db169fced22)
 
 ## Selección de Issues
+De acuerdo con lo entregado por sonar cloud se determinarón issues prioritarias según los requesitos del cliente.
 
 ### Issue 1
-Analizando, se determinaron que las issues prioritarias de acuerdo con los requesitos del cliente son las siguientes:
 ![image](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/cba170c4-c866-4783-9113-b79bf8e99099)
 
 Se selecciona lo anterior debido a que el cliente solicita que la plataforma sea segura y sólo accecible por el equipo de apprende, en caso de que accedan al código y obtengan la key de la API google se podría obtener información de las busquedas que realiza el equipo, pudiendo incluso contactar al tallerista aunque no pertenezcan al equipo.
