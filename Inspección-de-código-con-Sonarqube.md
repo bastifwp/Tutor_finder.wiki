@@ -1,6 +1,6 @@
 # Comentario al margen
 
-Se subió el repositorio de github a la plataforma soundcloud.io, al realizar pruebas notamos que no se puede obtener el resúmen del estado anterior, por lo cual la iteración 0 no cuenta con un resumen. Se tiene lo siguiente:
+Se subió el repositorio de github a la plataforma soundcloud.io, al realizar pruebas notamos que no se puede obtener el resúmen del estado anterior, por lo cual no pudimos recuperar el resúmen de issues de la iteración 0,  sin embargo obtuvimos el gráfico de issues entre la iteración 0 y 1:
 
 ![image](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/99b0f47c-c371-4191-9991-e33a511c4790)
 
