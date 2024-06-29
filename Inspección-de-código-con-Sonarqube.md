@@ -21,7 +21,18 @@ De acuerdo con lo entregado por sonar cloud se determinarón issues prioritarias
 ### Issue 1
 ![image](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/cba170c4-c866-4783-9113-b79bf8e99099)
 
-Se selecciona lo anterior debido a que el cliente solicita que la plataforma sea segura y sólo accecible por el equipo de apprende, en caso de que accedan al código y obtengan la key de la API google se podría obtener información de las busquedas que realiza el equipo, pudiendo incluso contactar al tallerista aunque no pertenezcan al equipo.
+La issue anterior indica que la key de la api de google está explicitamente en el código y se recomienda cambiarla, asegurarla y eliminarla del código.
+
+Se selecciona lo anterior debido a que el cliente solicita que la plataforma sea segura y sólo accecible por el equipo de apprende, en caso de que alguien externo acceda al código y obtengan la key de la API google se podría obtener información de las busquedas que realiza el equipo, pudiendo incluso contactar al tallerista aunque no pertenezcan al equipo.
 
 Como solución para lo anterior se propone un archivo txt (el cual no se subirá al repositorio) que tenga las claves de las apis.
+
+### Issue 2
+![image](https://github.com/bastifwp/Proyecto_Apprende/assets/128760008/dc9e4c8b-0af4-43f0-adc4-21ca3530b2dd)
+
+La issue anterior indica que el parámetro de una función no es consistente con los parámetros de los otros, se recomienta cambiar "cls" por "self" o agregar "self" 
+
+Se selecciona lo anterior pues la consistencia ayuda a comprender el código de una maner más sencilla en caso de que el equipo de apprende quiera realizar modificaciones.
+
+Como solución se cambió el parametro "cls" por "self".
 
