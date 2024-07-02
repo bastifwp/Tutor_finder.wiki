@@ -1,10 +1,9 @@
 # Plan de pruebas
 
 Como plan de prueba se realizarán los siguientes test utilizando el software Apache JMeter:
-* prueba 1: 10 usuarios consultan al endpoint para crear (POST) una búsqueda
-* prueba 2: 10 usuarios consultan al endpoint para modificar (PUT) un taller
-* prueba 3: 10 usuarios consultan al endpoint para crear (POST) un tallerista
-
+* prueba 1: 20 usuarios consultan al endpoint para crear (POST) una búsqueda
+* prueba 2: 20 usuarios consultan al endpoint para modificar (PUT) un taller
+* prueba 3: 10 usuarios consultan al endpoint para crear (POST) un respuesta
 ## Tiempos esperados
 
 De acuerdo con la cantidad de usuarios y la funcionalidad probada hemos determinado los siguientes tiempos de respuesta esperados:
